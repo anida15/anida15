@@ -1,43 +1,91 @@
+<div align="center">
 
-# 📧 Contacts:
-![Email](https://img.shields.io/badge/email-D14836?style=for-the-badge&logo=gmail&logoColor=white)  
-anidakimtai@gmail.com
-**Portfolio:** [https://portfolio-anida-kimtai.vercel.app/](https://portfolio-anida-kimtai.vercel.app/)
- 
- # 💻 Tech Stack
- 
-## Programming Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Swift](https://img.shields.io/badge/swift-%23FA7343.svg?style=for-the-badge&logo=swift&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+<a href="https://www.anidakimtai.com/"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05070d,55:0b3d2a,100:34e27a&height=230&section=header&text=Anida%20Kimtai&fontColor=ffffff&fontSize=58&fontAlignY=36&desc=Senior%20Software%20Developer&descSize=18&descAlignY=57&animation=fadeIn" alt="Anida Kimtai, Senior Software Developer" /></a>
 
-## Web Frameworks
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white) ![Node.js](https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%234FC08D.svg?style=for-the-badge&logo=vue-dot-js&logoColor=white) ![Next.js](https://img.shields.io/badge/next.js-%23000000.svg?style=for-the-badge&logo=next-dot-js&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) 
+<a href="https://www.anidakimtai.com/"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=22B863&center=true&vCenter=true&width=720&height=44&lines=I+build+software+that+solves+real+business+problems.;Insurance%2C+payments+and+claims+systems.;Web+apps%2C+APIs+and+the+integrations+between+them." alt="I build software that solves real business problems." /></a>
 
-## Mobile Development
-  ![Flutter](https://img.shields.io/badge/flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+[![Portfolio](https://img.shields.io/badge/Portfolio-anidakimtai.com-34E27A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=05070D)](https://www.anidakimtai.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-34E27A?style=for-the-badge&labelColor=05070D)](https://www.linkedin.com/in/anida-kimtai)
+[![Email](https://img.shields.io/badge/Email-Say_hello-34E27A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=05070D)](mailto:anidakimtai@gmail.com)
 
-## Database Management
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/mariadb-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/mongodb-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+</div>
 
-## DevOps and CI/CD
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
+## 👋 About me
 
-## Networking Administration
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) 
+I lead IT at **Birdview Insurance** in Nairobi, where I design and ship the insurance, payments and claims systems the business runs on: web apps, APIs and the integrations between them.
 
- 
- 
-## Software Development Practices
-![Agile](https://img.shields.io/badge/agile-007ACC?style=for-the-badge&logo=agile&logoColor=white) ![Scrum](https://img.shields.io/badge/scrum-0052CC?style=for-the-badge&logo=scrum&logoColor=white) 
+I work across the stack, from UI and APIs to databases, deployments, and the decisions that keep software easy to evolve. Off the main path I chase architecture, DevOps with Docker and Kubernetes, AI/ML with TensorFlow, and databases that refuse to lag.
 
-## Version Control
-![Git](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white) ![SVN](https://img.shields.io/badge/svn-809CC9?style=for-the-badge&logo=svn&logoColor=white)
+| 📍 Based in | 💼 Role | ⚡ Experience | 🎓 Education | 🟢 Status |
+|:--:|:--:|:--:|:--:|:--:|
+| Nairobi, Kenya | Head of IT, Birdview Insurance | 4+ years in production software | BSc Computer Science, Maseno University | Open to new roles and freelance work |
 
-## Machine Learning and AI
-![TensorFlow](https://img.shields.io/badge/tensorflow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white)  ![PyTorch](https://img.shields.io/badge/pytorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)  ![NLP](https://img.shields.io/badge/nlp-1A73E8?style=for-the-badge&logo=nlp&logoColor=white) ![Computer Vision](https://img.shields.io/badge/computer%20vision-FF6F61?style=for-the-badge&logo=vision&logoColor=white)
+## 🚀 Featured work
 
-## Data Science
-![Tableau](https://img.shields.io/badge/tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white) ![Power BI](https://img.shields.io/badge/power%20bi-F2C811?style=for-the-badge&logo=power-bi&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/matplotlib-%230a0a0a.svg?style=for-the-badge&logo=matplotlib&logoColor=white) ![Seaborn](https://img.shields.io/badge/seaborn-00557F?style=for-the-badge&logo=seaborn&logoColor=white)
- 
-## Embedded Systems
-![Arduino](https://img.shields.io/badge/arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white) 
+| Project | What it is |
+|:--|:--|
+| 🛡️ **[Birdview Microinsurance](https://birdviewmicroinsurance.com/)** | Microinsurance platform with online quotes, claims and payments |
+| 🎓 **[Linford Tech Academy](https://linfordacademy.com/)** | Course site for coding, robotics and IT training in Kenya |
+| 🌱 **[Smart Agriculture IoT](https://x.com/konzatech/status/1676575430801780737)** | IoT prototype presented to ICT Cabinet Secretary Eliud Owalo at the launch of the Jitume programme, Maseno University, July 2023 |
 
+## 🧱 What I build
+
+| | |
+|:--|:--|
+| 📄 **Insurance platforms**<br>Quotations, payments and claims | 💳 **Payment integrations**<br>M-Pesa, Stripe, Pesapal and other gateways |
+| ⚖️ **Underwriting and claims systems**<br>Automated underwriting and claims management | 📚 **Learning management**<br>Online courses, progress tracking and certificates |
+| 📱 **Mobile applications**<br>Apps for business and agriculture | 📡 **IoT solutions**<br>Connected sensors, such as smart agriculture monitoring |
+
+## 🛠️ Tech stack
+
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=ts,js,py,kotlin,java,php)
+
+**Frontend and mobile**
+
+![Frontend and mobile](https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter)
+
+**Backend and data**
+
+![Backend and data](https://skillicons.dev/icons?i=nodejs,django,rabbitmq,postgres,mysql,mongodb)
+
+**DevOps and cloud**
+
+![DevOps and cloud](https://skillicons.dev/icons?i=docker,kubernetes,gitlab,aws,gcp,linux,nginx)
+
+**How I work:** REST APIs · Microservices · Domain Driven Design · Test Driven Development · Agile Scrum
+
+<details>
+<summary><b>More tools I've worked with</b></summary>
+<br>
+
+- **AI and data:** TensorFlow, PyTorch, NLP, Computer Vision, Pandas, NumPy, Matplotlib, Seaborn, Tableau, Power BI
+- **Also:** Swift, Vue.js, MariaDB, Arduino, Git, SVN
+
+</details>
+
+## 🧭 Experience
+
+| When | Role | Where |
+|:--|:--|:--|
+| **Jul 2024 – Present** | Head of IT Department (Senior Software Developer) | Birdview Insurance |
+| Apr 2024 – May 2024 | Software Developer | Ottoman Security Services |
+| Jul 2023 – Aug 2023 | Software Developer | Genx Property Consultants |
+| May 2023 – Jul 2023 | Attachment, Farm Research Application | Kenya Seed Company |
+
+## 📈 GitHub activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=anida15&hide_border=true&background=05070D&ring=34E27A&fire=34E27A&currStreakLabel=34E27A&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+
+### Have a project worth building?
+
+Tell me what the business needs and I'll tell you how I'd build it.
+
+**[Start a conversation →](mailto:anidakimtai@gmail.com)**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:34e27a,45:0b3d2a,100:05070d&height=110&section=footer" alt="" />
+
+</div>
