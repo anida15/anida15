@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://www.anidakimtai.com/"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05070d,55:0b3d2a,100:34e27a&height=230&section=header&text=Anida%20Kimtai&fontColor=ffffff&fontSize=58&fontAlignY=36&desc=Senior%20Software%20Developer&descSize=18&descAlignY=57&animation=fadeIn" alt="Anida Kimtai, Senior Software Developer" /></a>
+<a href="https://www.anidakimtai.com/"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=34E27A&height=180&section=header&text=Anida%20Kimtai&fontColor=04080F&fontSize=58&fontAlignY=42&desc=Senior%20Software%20Developer&descSize=18&descAlignY=70&animation=fadeIn" alt="Anida Kimtai, Senior Software Developer" /></a>
 
-<a href="https://www.anidakimtai.com/"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=22B863&center=true&vCenter=true&width=720&height=44&lines=I+build+software+that+solves+real+business+problems.;Insurance%2C+payments+and+claims+systems.;Web+apps%2C+APIs+and+the+integrations+between+them." alt="I build software that solves real business problems." /></a>
+<a href="https://www.anidakimtai.com/"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=34E27A&center=true&vCenter=true&width=720&height=44&lines=I+build+software+that+solves+real+business+problems.;Insurance%2C+payments+and+claims+systems.;Web+apps%2C+APIs+and+the+integrations+between+them." alt="I build software that solves real business problems." /></a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-anidakimtai.com-34E27A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=05070D)](https://www.anidakimtai.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-34E27A?style=for-the-badge&labelColor=05070D)](https://www.linkedin.com/in/anida-kimtai)
@@ -86,6 +86,6 @@ Tell me what the business needs and I'll tell you how I'd build it.
 
 **[Start a conversation →](mailto:anidakimtai@gmail.com)**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:34e27a,45:0b3d2a,100:05070d&height=110&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=34E27A&height=60&section=footer" alt="" />
 
 </div>
